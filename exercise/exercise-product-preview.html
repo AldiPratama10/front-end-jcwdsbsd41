@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Gabrielle Essence Eau de Parfum</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="exercise-product-preview.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -19,25 +19,21 @@
     />
   </head>
   <body>
+    <div style="display: flex; align-items: center; justify-content: center; min-height: 100vh;">
     <div class="card">
-      <img
-        src="perfume.svg"
-        alt="Gabrielle Essence Eau de Parfum"
-        class="card-image"
-      />
+      <img src="Perfume.svg" alt="Gabrielle Essence Eau de Parfum" />
       <div class="card-content">
-        <div class="badge">PERFUME</div>
-        <h1 class="card-title">Gabrielle Essence Eau De Parfum</h1>
-        <p class="card-description">
+        <span class="badge">PERFUME</span>
+        <h1 class="perfume-name">Gabrielle Essence Eau de Parfum</h1>
+        <p class="perfume-description">
           A floral, solar and voluptuous interpretation composed by Olivier
           Polge, Perfumer-Creator for the House of CHANEL.
         </p>
-        <h1 class="price">$149.99<del class="deleted">$169.99</del></h1>
+        <h1 class="discounted">$149.99 <del class="original">$169.99</del></h1>
+        <h2 class="cart-button">
+          <img src="Cart.svg" alt="" /> Add to Cart
+        </h2>
       </div>
-      <div class="cart">
-        <img src="Cart.svg" alt="Cart" class="cart-icon" />
-        Add to cart
-      </div>
-    </div>
+    </div></div>
   </body>
 </html>
