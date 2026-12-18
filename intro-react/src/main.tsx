@@ -3,6 +3,7 @@ import './index.css'
 import App from './App.tsx'
 import RegisterPage from './pages/register/index.tsx'
 import Products from './pages/products/index.tsx';
+import State from './pages/state/index.tsx'
 import { createBrowserRouter, RouterProvider } from 'react-router'
 
 const router = createBrowserRouter([
@@ -17,6 +18,10 @@ const router = createBrowserRouter([
   {
     path: '/products',
     element: <Products />
+  },
+  {
+    path: '/state',
+    element: <State />
   }
 ])
 
