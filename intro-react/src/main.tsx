@@ -5,6 +5,7 @@ import RegisterPage from './pages/register/index.tsx'
 import Products from './pages/products/index.tsx';
 import State from './pages/state/index.tsx'
 import RefPage from './pages/ref/index.tsx';
+import SideEffectPage from './pages/side-effect/index.tsx';
 import { createBrowserRouter, RouterProvider } from 'react-router'
 
 const router = createBrowserRouter([
@@ -27,6 +28,10 @@ const router = createBrowserRouter([
   {
     path: '/ref',
     element: <RefPage />
+  },
+  {
+    path: '/side-effect',
+    element: <SideEffectPage />
   }
 ])
 
